@@ -1,6 +1,6 @@
 
 | **Type** | **Function** | **Description** | Examples |
-|----------|:-------------:|------:|------:|
+|:---------|:-------------|:----------------|:---------|
 | Space Transformation | *Feature Selection* | One or more features are removed. | |
 | Space Transformation | *Feature Augmentation* | One or more features are added. | |
 | Space Transformation | *Instance Drop* | One or more records are removed. | |
